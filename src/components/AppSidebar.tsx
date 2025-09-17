@@ -80,7 +80,7 @@ const AppSidebar = () => {
           <SidebarMenuItem>
             <SidebarMenuButton asChild>
               <Link href="/">
-                <Image src={logo} alt="logo" width={40} height={40} className="rounded-full"/>
+                <Image src={logo} alt="logo" width={30} height={30} className="rounded-full"/>
                 <span>Hajra Rana</span>
               </Link>
             </SidebarMenuButton>
