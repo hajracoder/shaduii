@@ -54,8 +54,8 @@ const Navbar = () => {
         <DropdownMenu>
           <DropdownMenuTrigger>
             <Avatar>
-              <AvatarImage src="https://avatars.githubusercontent.com/u/1486366" />
-              <AvatarFallback>CN</AvatarFallback>
+              <AvatarImage src="https://imgcdn.stablediffusionweb.com/2024/2/20/06f6096f-6c21-4f2b-bf16-34159be7d5ae.jpg" />
+              <AvatarFallback>HR</AvatarFallback>
             </Avatar>
           </DropdownMenuTrigger>
           <DropdownMenuContent sideOffset={10}>

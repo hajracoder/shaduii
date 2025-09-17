@@ -29,6 +29,7 @@ import {
   SidebarMenuSubItem,
   SidebarSeparator,
 } from "./ui/sidebar";
+import logo from "../assests/logo.jpg"
 import Link from "next/link";
 import Image from "next/image";
 import {
@@ -79,8 +80,8 @@ const AppSidebar = () => {
           <SidebarMenuItem>
             <SidebarMenuButton asChild>
               <Link href="/">
-                <Image src="/logo.svg" alt="logo" width={20} height={20} />
-                <span>Lama Dev</span>
+                <Image src={logo} alt="logo" width={40} height={40} />
+                <span>Hajra Rana</span>
               </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
@@ -208,7 +209,7 @@ const AppSidebar = () => {
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
                 <SidebarMenuButton>
-                  <User2 /> John Doe <ChevronUp className="ml-auto" />
+                  <User2 /> Hajra RANA <ChevronUp className="ml-auto" />
                 </SidebarMenuButton>
               </DropdownMenuTrigger>
               <DropdownMenuContent align="end">
